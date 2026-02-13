@@ -8,10 +8,11 @@ import sys
 import json
 import base64
 import time
+import os
 import requests
 from pathlib import Path
 
-API_KEY = ""
+API_KEY = os.environ.get("OPENAI_API_KEY", "")
 BASE_URL = "https://api.openai.com/v1/images/generations"
 MAX_RETRIES = 3
 
